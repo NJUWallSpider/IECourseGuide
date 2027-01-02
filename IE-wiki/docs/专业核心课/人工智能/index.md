@@ -60,6 +60,7 @@ abbrs:
 
 ## 课程材料
 
+
 - 主要材料：教学PPT(课前发讲义，课后发标注版)
 - 参考资料：
     - 人工智能：现代方法（第四版）》，Stuart Russell, Peter Norvig，人民邮电出版社
@@ -69,6 +70,39 @@ abbrs:
     - 《最优化：建模、算法与理论》，刘浩洋、户将、李勇锋、文再文著，高等教育出版社（[下载](http://faculty.bicmr.pku.edu.cn/~wenzw/optbook.html)）
     - 《Python机器学习：基于PyTorch 和Scikit-Learn》by Sebastian Raschka; Yuxi(Hayden) Liu; Vahid Mirjalili，机械工业出版社
     - 《机器学习方法》，李航著，清华大学出版社
+- ## 本次新增资料（FA26 人工智能课程）
+
+本次新增课程课件讲义、作业压缩包与期中/期末 A4 速查表。课件按课次整理，多数包含两个版本：**Handout** 为原版讲义，**Annotated** 为标注版（部分课件缺失），建议对照阅读；lec16与leec17为讲座内容
+
+### 一、课程作业
+
+- 第一次作业：[HW1.zip](./HW1.zip)
+- 第二次作业：[HW2(1).zip](./HW2%281%29.zip)
+
+### 二、课件讲义（按课次排序）
+
+- **Lec01｜AI 简介**： [Lec01-FA26-AI-Intro.pdf](./Lec01-FA26-AI-Intro.pdf)
+- **Lec02｜搜索**： [Lec02-Handout-FA26-搜索.pdf](./Lec02-Handout-FA26-搜索.pdf)（Handout） · [Lec02-FA26-搜索 Annotated.pdf](./Lec02-FA26-%E6%90%9C%E7%B4%A2%20Annotated.pdf)（Annotated）
+- **Lec03｜机器学习与线性回归（ML-LR）**： [Lec03-Handout-FA26-ML-LR.pdf](./Lec03-Handout-FA26-ML-LR.pdf)（Handout） · [Lec03-FA26-ML-LR Annotated.pdf](./Lec03-FA26-ML-LR%20Annotated.pdf)（Annotated）
+- **Lec04｜最优化与机器学习（OPT-ML）**： [Lec04-Handout-FA26-OPT-ML.pdf](./Lec04-Handout-FA26-OPT-ML.pdf)（Handout） · [Lec04-FA26-OPT-ML Annotated.pdf](./Lec04-FA26-OPT-ML%20Annotated.pdf)（Annotated）
+- **Lec05｜正则化与 PGD（Reg-PGD）**： [Lec05-Handout-FA26-Reg-PGD.pdf](./Lec05-Handout-FA26-Reg-PGD.pdf)（Handout） · [Lec05-FA26-Reg-PGD Annotated.pdf](./Lec05-FA26-Reg-PGD%20Annotated.pdf)（Annotated）
+- **Lec06｜分类（Classification）**： [Lec06-Handout-FA26-Classification.pdf](./Lec06-Handout-FA26-Classification.pdf)（Handout） · [Lec06-FA26-Classification Annotated.pdf](./Lec06-FA26-Classification%20Annotated.pdf)（Annotated）
+- **Lec07｜SVM 与决策树**： [Lec07-Handout-FA26-SVM-DecisionTree.pdf](./Lec07-Handout-FA26-SVM-DecisionTree.pdf)（Handout） · [Lec07-FA26-SVM-DecisionTree Annotated.pdf](./Lec07-FA26-SVM-DecisionTree%20Annotated.pdf)（Annotated）
+- **Lec08｜决策树、集成与统计学习理论（Ensemble-SLT）**： [Lec08-Handout-FA26-DecisionTree-Ensemble-SLT.pdf](./Lec08-Handout-FA26-DecisionTree-Ensemble-SLT.pdf)（Handout） · [Lec08-FA26-DecisionTree-Ensemble-SLT Annotated.pdf](./Lec08-FA26-DecisionTree-Ensemble-SLT%20Annotated.pdf)（Annotated）
+- **Lec09｜无监督学习（Unsupervised Learning）**： [Lec09-Handout-FA26-UnsupervisedLearning.pdf](./Lec09-Handout-FA26-UnsupervisedLearning.pdf)（Handout） · [Lec09-FA26-UnsupervisedLearning Annotated.pdf](./Lec09-FA26-UnsupervisedLearning%20Annotated.pdf)（Annotated）
+- **Lec10｜深度学习入门与 PyTorch（IntroDL-PyTorch）**： [Lec10-Handout-FA26-IntroDL-PyTorch.pdf](./Lec10-Handout-FA26-IntroDL-PyTorch.pdf)（Handout）
+- **Lec12｜神经网络、CNN 与计算机视觉（NN-CNN-CV）**： [Lec12-Handout-FA26-NN-CNN-CV.pdf](./Lec12-Handout-FA26-NN-CNN-CV.pdf)（Handout） · [Lec12-FA26-NN-CNN-CV Annotated.pdf](./Lec12-FA26-NN-CNN-CV%20Annotated.pdf)（Annotated）
+- **Lec13｜强化学习（RL）Part 1 / Part 2**： [Lec13-Handout-FA26-RL-Part1.pdf](./Lec13-Handout-FA26-RL-Part1.pdf)（Part 1，Handout） · [Lec13-FA26-RL-Part2.pdf](./Lec13-FA26-RL-Part2.pdf)（Part 2）
+- **Lec14｜强化学习（RL）Part 3**： [Lec14-Handout-FA26-RL-Part3.pdf](./Lec14-Handout-FA26-RL-Part3.pdf)（Handout） · [Lec14-FA26-RL-Part3 Annotated.pdf](./Lec14-FA26-RL-Part3%20Annotated.pdf)（Annotated）
+- **Lec15｜Transformer 与大语言模型（LLM）**： [Lec15-Handout-FA26-Transformer-LLM.pdf](./Lec15-Handout-FA26-Transformer-LLM.pdf)（Handout） · [Lec15-FA26-Transformer-LLM Annotated (1).pdf](./Lec15-FA26-Transformer-LLM%20Annotated%20%281%29.pdf)（Annotated）
+- **Lec18｜大语言模型期末专题（LLM-Final）**： [Lec18-Handout-FA26-LLM-Final.pdf](./Lec18-Handout-FA26-LLM-Final.pdf)（Handout）
+
+### 三、期中 / 期末 A4 速查表（Word 版，可直接打印）
+
+整理的cheating sheet。因篇幅限制，其中未包含我个人认为过于简单的内容，但不代表考试不会考察。
+
+- **期中速查表**（依据复习指南整理，A4 双面）：[人工智能FA26_期中A4速查表_依据复习指南.docx](./人工智能FA26_期中A4速查表_依据复习指南.docx)
+- **期末速查表**（覆盖全范围，含算例与模板补充，A4 双面）（划线内容为2026秋期末试卷考到的知识点）：[人工智能FA26_期末A4速查表_全范围_含算例与模板补充.docx](./人工智能FA26_期末A4速查表_全范围_含算例与模板补充.docx)
 
 ## 关键时间
 
